@@ -1,4 +1,4 @@
-package basic1;
+ package basic1;
 
 public class Type_casting_and_conversion {
 //type casting
@@ -9,6 +9,7 @@ public class Type_casting_and_conversion {
 		//b=a;//byte size is 8 bits and int is of 32
 		b=(byte)a; //give output zero if a value bigger that 127
 		//a=b;
+		
 
 		System.out.println(b);
 		float f=5.6f;

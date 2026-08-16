@@ -2,7 +2,7 @@ package basic1;
 
 public class SwitchCase {
 	 public static void main(String[] args) {
-	        String day = "Wednesday";
+	        String day = "Sunday";
 	        switch (day) {
 	         case "Sunday","Saturday":
 	           System.out.println("Today is Sunday");

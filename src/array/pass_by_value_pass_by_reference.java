@@ -16,10 +16,21 @@ public class pass_by_value_pass_by_reference {
 		//any change in function will change when called 
 		//array use pass by refrence 
 		int nonchangable=5;//pass by value
-		//any change in function will not change when called 
-		update(marks,nonchangable);
+		//any change in function will not change when called no change in orignal value
+		
 		for(int i=0;i<marks.length;i++) {
-			System.out.print(marks[i]+" "+nonchangable);
+			System.out.print(marks[i]+" "+nonchangable+" ");
+		}
+		System.out.println("\n");
+		
+		
+		
+		
+		update(marks,nonchangable);
+		
+		
+		for(int i=0;i<marks.length;i++) {
+			System.out.print(marks[i]+" "+nonchangable+" ");
 		}
 		System.out.println();
 		

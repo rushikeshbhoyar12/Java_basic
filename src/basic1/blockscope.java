@@ -9,6 +9,7 @@ public class blockscope {
 		 
 		int s=1;
 		System.out.println(p);
+		System.out.println(s);
 		}
 		// System.out.println(s)//block scope give error 
 		 System.out.println(p);

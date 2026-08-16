@@ -32,7 +32,7 @@ public class Array_object {
 		students[0]=s1;
 		students[1]=s2;
 		students[2]=s3;
-		System.out.print(students[0].name+students[0].marks);
+		System.out.println(students[0].name+students[0].marks);
 		
 		for(int i=0;i<students.length;i++)
 		{

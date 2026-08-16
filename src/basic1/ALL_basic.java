@@ -10,9 +10,9 @@ public class ALL_basic {
 	 short sh=558;//2 byte->16bits-> -32768 to 32767
 	 long l=5854l;//8 bytes
 	 
-	 float f=5.8f;
+	 float f=5.8f;//4 bytes 
 	 double d=5.8;
-	 char c= 'k';//single quote for char
+	 char c= 'k';//single quote for char //2 byte
 	 String s = "k";//double quote for string
 	 boolean b=true;
 	 

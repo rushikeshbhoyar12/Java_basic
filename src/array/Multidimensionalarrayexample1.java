@@ -22,6 +22,8 @@ public class Multidimensionalarrayexample1 {
 	            for (int j = 0; j < arr.length; j++) {
 	                result[i][j] = 0;
 	                for (int k = 0; k < arr.length; k++) {
+	                  //  result[i][j] = result[i][j]+(arr[i][k] * arr1[k][j])
+	                	//or
 	                    result[i][j] += arr[i][k] * arr1[k][j];
 	                }
 	                System.out.printf("%d \t ", result[i][j]);

@@ -5,9 +5,9 @@ public class Dowhile {
 	        int i = 0;
 	        do {
 	            System.out.println(i);
-	          
+	            i++;
 	        } while (i<9);
-	        i++;
+	       
 	        System.out.println("kbei");
 	  
 	  
@@ -16,12 +16,15 @@ public class Dowhile {
       do {
 		  do {
 			  System.out.print("*"); 
-			 l++;
+			  l++;
 		  }while(j>=l);
 		  System.out.print("\n");
 		j++;
-	   l=1; 
+		l=1;
+	   
 	  }while(j<=o);
+      
+      
       System.out.println("-------");
       int p=0,y=5,m=0;
       do {

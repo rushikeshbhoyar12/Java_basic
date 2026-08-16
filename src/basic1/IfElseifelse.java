@@ -8,7 +8,7 @@ public class IfElseifelse {
             System.out.println("Details of Mohan.");
         } else if (name[2] == "Rohan" && Roll[1] == 36) {
             System.out.println("Details of Rohan.");
-        } else if (name[2] == "Soham" && Roll[2] == 71) {
+        } else if (name[1] == "Soham" || Roll[2] == 71) {
             System.out.println("Details of Soham.");
         } else {
             System.out.println("Invalid details.");
